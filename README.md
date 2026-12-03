@@ -27,6 +27,10 @@ Entries should be valid domain names and are checked by the CI workflow. The rul
 - no hyphen-before-dot sequence
 - valid public TLDs (https://data.iana.org/TLD/tlds-alpha-by-domain.txt), with .onion allowed
 
+## Handling invalid entries
+
+Run `python validate_domains.py --comment-invalid` to preserve invalid entries as comments annotated with their validation reasons. Running without this option reports invalid entries without modifying the files or stopping the command. The test suite checks that active entries are valid.
+
 ## Notes
 
 - The files are simple text-based blocklists.
